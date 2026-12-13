@@ -1,0 +1,3 @@
+{ "title": "Pocket Putt", "version": "1.0.0", "bg": "#6cb85c", "scripts": ["holes.js", "game.js"],
+  "sfx": ["click","impact","wood","woodslide","bounce","splash","popper","drip","win","chime","swish"],
+  "font": { "name": "Fredoka (Milena Brandao, Hafontia)", "file": "@fontsource/fredoka/files/fredoka-latin-700-normal.woff2" } }

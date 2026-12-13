@@ -1,0 +1,7 @@
+{
+  "advertisement": {
+    "interstitial": { "placements": [ { "id": "next_hole" }, { "id": "retry" }, { "id": "restart" }, { "id": "menu" } ] },
+    "rewarded": { "placements": [ { "id": "mulligan" } ] }
+  },
+  "device": { "useBuiltInOrientationPopup": false }
+}
